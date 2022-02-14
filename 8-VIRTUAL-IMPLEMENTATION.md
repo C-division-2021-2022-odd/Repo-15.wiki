@@ -10,6 +10,9 @@
 
 subsytem:Movement
 
+![flowchart](https://user-images.githubusercontent.com/97272476/153879793-dc4b10cc-bf55-4e38-9981-2f2e01593eb9.png)
+
+
 
 ## 8.3 Circuit diagram
 
