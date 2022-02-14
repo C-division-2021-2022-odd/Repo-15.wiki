@@ -1,5 +1,10 @@
 ## 8.1 Bill of materials
 
+|Subsystems|Parts|Materials|Description|Quantity|
+|----------|-----|---------|-----------|--------|
+|Movement|Dc motor|--- |60 rpm|1|
+|        |Wheels|Iron|---  |4|
+
 
 
 
