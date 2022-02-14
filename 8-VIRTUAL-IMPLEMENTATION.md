@@ -4,7 +4,8 @@
 |----------|-----|---------|-----------|--------|
 |Movement|Dc motor|--- |60 rpm|1|
 |        |Wheels|Iron|---  |4|
-
+|  |Motor clamps|Acrylic or Metal|   |5-6|
+ 
 
 
 
