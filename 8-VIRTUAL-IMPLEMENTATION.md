@@ -1,4 +1,4 @@
-8.1 Bill of materials
+## 8.1 Bill of materials
 
 
 
@@ -6,14 +6,12 @@
 
 
 
-8.2 Flow chart
+## 8.2 Flow chart
 
 subsytem:Movement
 
-[flowchart virtual implementation.docx](https://github.com/C-division-2021-2022-odd/Repo-15/files/8061222/flowchart.virtual.implementation.docx)
 
-
-8.3 Circuit diagram
+## 8.3 Circuit diagram
 
 Subsystem:Movement
 
