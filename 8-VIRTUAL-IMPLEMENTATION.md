@@ -26,3 +26,22 @@ Subsystem:Movement
 
 ![circuit2](https://user-images.githubusercontent.com/97272476/153889423-a360916f-9f73-43a6-a80f-f1d8b9d926e1.png)
 
+
+## 3d Modelling
+SUBSYSTEM: SOWING
+
+
+![Screenshot 2022-02-14 125154](https://user-images.githubusercontent.com/96572417/153982220-23f3a68d-30ee-4fba-b8bf-84b0a65941fa.png)
+
+
+Flow chart:SOWING
+
+
+![ssssssssss](https://user-images.githubusercontent.com/96572417/153982382-937dfce6-a477-455d-85a4-e2a28099f722.png)
+
+
+BILL OF MATERIALS:
+
+![nnnnnn](https://user-images.githubusercontent.com/96572417/153982753-17018429-8408-4832-85ce-57f1b200e1c5.png)
+
+
