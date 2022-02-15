@@ -45,7 +45,17 @@ Flow chart:SOWING
 
 BILL OF MATERIALS:
 
-![nnnnnn](https://user-images.githubusercontent.com/96572417/153982753-17018429-8408-4832-85ce-57f1b200e1c5.png)
+
+
+|s.no|Parts name|Materials required|Description|Quantity| fabrication required|
+|----------|-----|---------|-----------|--------|-|
+|1.|Micro controller|-|aurduino mega 2560|1|-|
+|2.|Servo motor|-|-|1|-|
+|3.|Container|plastic|can store upto 100 grams|1| cutting and attaching|
+|4.|Funnel|plastic|radius of 4 cm above and diameter 1.5cm depth|1|cutting and attaching|
+|5.|Sensor|-|IR sensor|1|connecting|
+|6.|conveyar belt|rubber or synthetic|-|1|attaching|
+|7.|wires, gears, |-|-|-|-|
 
 
 circuit:
