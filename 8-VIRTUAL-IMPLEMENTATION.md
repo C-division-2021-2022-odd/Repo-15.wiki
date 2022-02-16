@@ -1,57 +1,63 @@
-## 8.0 FLOW CHART
-### SUBSYSTEM:- DIGGING
-![vikas](https://user-images.githubusercontent.com/96572448/154193447-1564e2a6-6958-4cc8-87a4-22e99517313d.png)
-
-## 8.1 Bill of materials
-
-|Subsystems|Parts|Materials|Description|Quantity|
-|----------|-----|---------|-----------|--------|
-|Movement|Dc motor|--- |60 rpm|1|
-|        |Wheels|Iron|---  |4|
-|  |Motor clamps|Acrylic or Metal|   |5-6|
- 
+# 6.1 3D MODELLING
 
 
+ |SUBSYSTEM: SOWING|
+|-|
+
+![Screenshot 2022-02-14 125529](https://user-images.githubusercontent.com/96572417/154241227-3bd94ded-4586-4042-8f44-466b28d036ec.png)
+
+|SUBSYSTEM: MOVEMENT|
+|-|
+
+|SUBSYSTEM: DIGGING|
+|-|
+
+|SUBSYSTEM: INDICATION|
+|-|
 
 
+# 6.2 CIRCUIT DIAGRAM
 
+ |SUBSYSTEM: SOWING|
+|-|
 
-## 8.2 Flow chart
+![sssssssssssssssssssssssss](https://user-images.githubusercontent.com/96572417/154248581-5eb1b315-f267-4d39-bb69-eea57bcc1c7a.png)
 
-subsytem:Movement
-
-
-
-
-![flowchart](https://user-images.githubusercontent.com/97272476/153879793-dc4b10cc-bf55-4e38-9981-2f2e01593eb9.png)
-
-
-
-## 8.3 Circuit diagram
-
-Subsystem:Movement
+|SUBSYSTEM: MOVEMENT|
+|-|
 
 ![circuit2](https://user-images.githubusercontent.com/97272476/153889423-a360916f-9f73-43a6-a80f-f1d8b9d926e1.png)
 
+|SUBSYSTEM: DIGGING|
+|-|
 
-## 3d Modelling
-SUBSYSTEM: SOWING
+|SUBSYSTEM: INDICATION|
+|-|
 
+# 6.3 FLOW CHART
 
-![Screenshot 2022-02-14 125154](https://user-images.githubusercontent.com/96572417/153982220-23f3a68d-30ee-4fba-b8bf-84b0a65941fa.png)
-
-
-Flow chart:SOWING
-
+|SUBSYSTEM: SOWING|
+|-|
 
 ![png](https://user-images.githubusercontent.com/96572417/154235993-edfcd8e1-aa76-4683-b2d7-2d2cf21511ed.png)
 
 
+|SUBSYSTEM: MOVEMENT|
+|-|
 
+![flowchart](https://user-images.githubusercontent.com/97272476/153879793-dc4b10cc-bf55-4e38-9981-2f2e01593eb9.png)
 
-BILL OF MATERIALS:
+|SUBSYSTEM: DIGGING|
+|-|
 
+![vikas](https://user-images.githubusercontent.com/96572448/154193447-1564e2a6-6958-4cc8-87a4-22e99517313d.png)
 
+|SUBSYSTEM: INDICATION|
+|-|
+
+# 6.4 BILL OF MATERIALS
+|SUBSYSTEM: SOWING|
+|-|
 
 |s.no|Parts name|Materials required|Description|Quantity| fabrication required|
 |----------|-----|---------|-----------|--------|-|
@@ -63,9 +69,23 @@ BILL OF MATERIALS:
 |6.|conveyar belt|rubber or synthetic|-|1|attaching|
 |7.|wires, gears, |-|-|-|-|
 
+|SUBSYSTEM: MOVEMENT|
+|-|
 
-circuit:
 
 
-![circuit](https://user-images.githubusercontent.com/96572417/153987374-79653a16-892d-466a-85e0-032e4745089f.png)
+|Subsystems|Parts|Materials|Description|Quantity|
+|----------|-----|---------|-----------|--------|
+|Movement|Dc motor|--- |60 rpm|1|
+|        |Wheels|Iron|---  |4|
+|  |Motor clamps|Acrylic or Metal|   |5-6|
+
+|SUBSYSTEM: DIGGING|
+|-|
+
+|SUBSYSTEM: INDICATION|
+|-|
+
+
+
 
