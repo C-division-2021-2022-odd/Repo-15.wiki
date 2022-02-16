@@ -44,7 +44,9 @@ SUBSYSTEM: SOWING
 Flow chart:SOWING
 
 
-![ssssssssss](https://user-images.githubusercontent.com/96572417/153982382-937dfce6-a477-455d-85a4-e2a28099f722.png)
+![png](https://user-images.githubusercontent.com/96572417/154235993-edfcd8e1-aa76-4683-b2d7-2d2cf21511ed.png)
+
+
 
 
 BILL OF MATERIALS:
