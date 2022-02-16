@@ -1,3 +1,7 @@
+## 8.0 FLOW CHART
+### SUBSYSTEM:- DIGGING
+![vikas](https://user-images.githubusercontent.com/96572448/154193447-1564e2a6-6958-4cc8-87a4-22e99517313d.png)
+
 ## 8.1 Bill of materials
 
 |Subsystems|Parts|Materials|Description|Quantity|
