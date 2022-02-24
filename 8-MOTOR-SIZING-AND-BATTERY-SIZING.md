@@ -11,4 +11,6 @@
 |Micro controller| | |
 |wheels| 4 | |
 |Foam sheet| | |
+|sensor| | |
+
 
