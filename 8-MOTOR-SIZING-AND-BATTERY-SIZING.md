@@ -13,4 +13,18 @@
 |Foam sheet| | |
 |sensor| | |
 
+# ADAPTER SIZING
+TOTAL RATING:
 
+|voltage rating|current rating|
+|--------------|--------------|
+|12v|320mA|
+
+# Applying the factor of safety
+
+FOS=1.2
+|Voltage rating|current rating|
+|--------------|--------------|
+|12v|384mA|
+
+Therefore in our course project we make use of 1 adapter of 12v and 0.5A##  
