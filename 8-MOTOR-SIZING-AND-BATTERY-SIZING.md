@@ -7,10 +7,10 @@
 |funnel|1|50 gm|
 |seed box|1|100 gm|
 |Rotator|1| |
-|DC Motor| | |
-|Micro controller| | |
-|wheels| 4 | |
-|Foam sheet| | |
+|DC Motor|2 |520g |
+|Micro controller|1 |25g |
+|wheels| 4 |250g |
+|Foam sheet|1 |350g |
 |sensor| | |
 
 # ADAPTER SIZING
